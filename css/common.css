@@ -192,9 +192,11 @@ a {
 
 
 #boxes {
+  width: auto;
   display: flex;
   align-items: flex-start;
   gap: 16px;
+  flex-wrap: wrap;
 }
 
 
